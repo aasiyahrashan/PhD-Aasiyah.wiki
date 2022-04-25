@@ -1,0 +1,4 @@
+- Permissions to access data
+- Debrief on discussion with Cornel and Bharath
+- Data quality checks progress on implementation
+- Summary of OMOP dataset with the tracheostomy timing question in mind
