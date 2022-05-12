@@ -28,4 +28,39 @@ Asked about when trache goes wrong/fails. Very rare for trache to fail. Normally
 
 Normally, if patients are having a tracheostomy, it would be within a week. So the RCT he'd be interested is tracheostomy within a week vs longer than a week. Neuro patients have to be excluded. Warns that it's really important to look for non-clinical indications for giving a tracheostomy in lower resource settings.
 
-## 
+## B
+Would do a tracheostomy in 2 situations. 
+
+Situation 1. 
+Patients expected to have prolonged need for ventilatory support. eg, Pneumonia, bad respiratory muscles, 
+
+It has the advantage of being easier to clear secretions from, and can put speaking valve if they’re fit enough.
+If respiratory system is not looking good, they sometimes wait 10-11 days because of the trac man data. 
+
+Situation 2. 
+Second situation is neuro patients whose respiratory muscles work fine, but who not conscious enough to prevent themselves choking when they breathe. They don't need a ventilator. These patients get a trache fairly quickly, normally in the first 2-3 days. If they get pneumonia as well, trache is more likely to happen. 
+
+Care has to be paid for, so there's also the advantage of getting them off a higher level ICU faster.
+
+So the question is different for 2 groups of patients. Recommends restricting it to the first group to start with.  
+First group would be medical patients, patients who came with sepsis, pneumonia, chemical/inhalation injury, drug overdose, pancreatitis. 
+
+Second group, neurological patients, neurosurgical. 
+
+
+Medical patients advantages of doing trache. If very sick doesn’t change much. If they’re beginning to get better, it helps them reduce sedation. 
+More involved in rehabilitation. Family visit. Eat. 
+
+ETT harder to protect. 
+Do the advantages outweigh the risk.
+
+Trache is normally done percutaneously by intensivists. If it's very complicated, it's done by an ENT surgeon either in operating room or ICU. 
+
+Risk of bleeding. Mild, or delayed catastrophic. 
+Local site infection. 
+If the tube is long 
+
+Fistula longer term complication. 
+Also, they could have a narrowed trachea or collapsed one for rest of life. 
+
+The trache normally happens after a couple of weeks in ICU. Then there's normally another 2-3 week stay in the main ICU before their care gets stepped down.
