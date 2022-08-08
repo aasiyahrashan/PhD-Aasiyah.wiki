@@ -1,3 +1,7 @@
+- Thesis committee proposal https://docs.google.com/document/d/1HFWp4L3g3MWcpT_iOeqBtcTswfrl4FHyNlf4XOMI7t0/edit
+- PDP List of courses (Actual PDP on research log) https://docs.google.com/document/d/1xrLQRmJikxpNSlfdcuKPTwh8vtrH32RzRNGdlE6KMjE/edit
+
+
 - OMOP protocol - https://docs.google.com/document/d/145qEhhkx9zpkwObmchxK5RuQOY9AFj6oqtNUTSlXC4Q/edit#
 - Trache timing protocol - https://docs.google.com/document/d/1lp64UOcJt5pb_BTfudecQ5GzgnZ_95QixEIY98pt-AU/edit#
 - CCAA DAC application - https://docs.google.com/document/d/1MeU33TyWlbWGWnlLtFbTsWaXEjFjwMWw/edit 
