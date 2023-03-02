@@ -1,3 +1,6 @@
+#### 2023-03-02
+New draft of OMOP manuscript https://docs.google.com/document/d/1BI4Nwph-7Bztxba0uodiAlZQWi7iQqdXG3ckptdTijo/edit#
+
 - Thesis committee proposal https://docs.google.com/document/d/1HFWp4L3g3MWcpT_iOeqBtcTswfrl4FHyNlf4XOMI7t0/edit
 - PDP List of courses (Actual PDP on research log) https://docs.google.com/document/d/1xrLQRmJikxpNSlfdcuKPTwh8vtrH32RzRNGdlE6KMjE/edit
 
