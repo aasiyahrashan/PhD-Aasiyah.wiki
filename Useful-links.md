@@ -1,3 +1,6 @@
+#### 2023-03-25
+Updated OMOP plan - https://docs.google.com/document/d/16m4wvSf2uEnSxSsCK83HNDxCkVFctLvutYvVZESdTqI/edit
+
 #### 2023-03-02
 New draft of OMOP manuscript https://docs.google.com/document/d/1BI4Nwph-7Bztxba0uodiAlZQWi7iQqdXG3ckptdTijo/edit#
 
