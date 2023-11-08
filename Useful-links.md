@@ -1,3 +1,6 @@
+#### 2023-11-08
+Prolonged MV prediction model draft methods - https://docs.google.com/document/d/1oB2nBzrbtuLqyJpb8u1VOYWYGLeDuzERyoAScFWzYIA/edit#heading=h.x1zgnxqj6i0m
+
 #### 2023-03-25
 Updated OMOP plan - https://docs.google.com/document/d/16m4wvSf2uEnSxSsCK83HNDxCkVFctLvutYvVZESdTqI/edit
 
