@@ -1,3 +1,11 @@
+#### 2024-11-07
+
+Ventilation information for CCHIC- 
+https://docs.google.com/document/d/1Yh6nchx1XfzpNahR9YhLnD6vxmdKBekybI3NGlR7NMQ/edit?tab=t.0
+
+Chapter outline - 
+https://docs.google.com/document/d/1xHgq_NdTO6FRVEHBc8rqXpND5jcZ9mIRkMzKZdQ8Yww/edit?tab=t.0
+
 #### 2023-11-08
 Prolonged MV prediction model draft methods - https://docs.google.com/document/d/1oB2nBzrbtuLqyJpb8u1VOYWYGLeDuzERyoAScFWzYIA/edit#heading=h.x1zgnxqj6i0m
 
