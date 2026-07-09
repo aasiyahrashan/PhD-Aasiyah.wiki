@@ -1,20 +1,21 @@
 - Enter continuing research status (Current phd time expires Sep 2026)
-- Just need to email CDT person. CRS is free and will end of Aug 2027
+    - Just need to email CDT person. CRS is free and will end of Aug 2027
 
 - Update research log
 
 - Enter for exam. Ideally done 4 months before submission. (I have to submit this)
-- Requires thesis title and subject area
+    - Requires thesis title and subject area
 
-- Decide on examiners
-- Steve fills in examiner nomination form. 4 months before thesis submission.  
-- Need one internal (UCL) and one external. Can't be upgrade examiners or TC members. UCL examiner can't be from the same department (assuming IHI) unless specifically approved. Can do 2 external if no one in UCL suitable.
-- Need to submit 300 word abstract of the thesis
+- Decide on examiners and fill in nomination
+    - Steve fills in examiner nomination form. 4 months before thesis submission.  
+    - Need one internal (UCL) and one external. Can't be upgrade examiners or TC members. UCL examiner can't be from the same department (assuming IHI) unless specifically approved. Can do 2 external if no one in UCL suitable.
+    - Need to submit 300 word abstract of the thesis
 
 - Do final thesis committee meeting. Ideally around exam entry time. 
 
 
 - Submit thesis between six weeks and 3 months before viva
+
 - Do viva
 
 
