@@ -1,5 +1,19 @@
-- Enter continuing research status (Current phd time expires Sep 2026)
-    - Just need to email CDT person. CRS is free and will end of Aug 2027
+- Chapter 10. Critical care medicine, American journal of respiratory and critical care medicine, Intensive care medicine. The problem with ICM is that they are very euro centric. 
+- For the chapters where I'm not aiming to publish, report according to an equator standard and a simple manuscript template. 
+- OMOP creation 
+- 7 is published
+- 8 is the base cohort
+
+For thesis development, Abi had a couple of sessions where Abi asked a couple of questions, zoom transcribed it, and she edited over the top of it. Abi and Matt are happy to. 
+
+First email Abi and Matt about the data access agreements with CCAA. 
+Fire a warning flare, saying result are coming and draft manuscript is coming. Message before saying. 
+
+
+
+- Make a table of dates and descriptions and dates. 
+- If I want things like manuscripts and fees paid for by CCAA, that would need to be submitted by December.
+- Note that I'm ideally planning to have the thesis actually written well before December, let the examiner and admin thing happen on it's own timeline. 
 
 - Update research log
 
@@ -10,6 +24,7 @@
     - Steve fills in examiner nomination form. 4 months before thesis submission.  
     - Need one internal (UCL) and one external. Can't be upgrade examiners or TC members. UCL examiner can't be from the same department (assuming IHI) unless specifically approved. Can do 2 external if no one in UCL suitable.
     - Need to submit 300 word abstract of the thesis
+- ?Dave Pilcher. Check my co-authorship.
 
 - Do final thesis committee meeting. Ideally around exam entry time. 
 
@@ -17,6 +32,9 @@
 - Submit thesis between six weeks and 3 months before viva
 
 - Do viva
+
+
+
 
 
 Links on process
