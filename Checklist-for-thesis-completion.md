@@ -1,4 +1,4 @@
-- Chapter 10. Critical care medicine, American journal of respiratory and critical care medicine, Intensive care medicine. The problem with ICM is that they are very euro centric. 
+- Chapter 10. Critical care medicine, American journal of respiratory and critical care medicine, Intensive care medicine, but they prefer HIC data.
 - For the chapters where I'm not aiming to publish, report according to an equator standard and a simple manuscript template. 
 - OMOP creation 
 - 7 is published
